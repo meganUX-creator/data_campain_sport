@@ -177,7 +177,7 @@
                                 </div>
                                 <!-- Dashboard Header -->
                                 <div class="d-flex justify-content-between align-items-center mb-3">
-                                    <h5 class="fw-bold mb-0 text-white" style="font-size: 1.1rem;">每日數據大盤</h5>
+                                    <h5 class="fw-bold mb-0 text-white" style="font-size: 1.1rem;">每日数据大盘</h5>
                                     <div class="btn-group btn-group-sm" role="group" id="dashboard-range-selector" style="background-color: #1e293b; border-radius: 6px; padding: 2px;">
                                         <button type="button" class="btn btn-sm text-white active px-3" data-range="7days" style="border-radius: 4px; font-size: 0.75rem;">近7天</button>
                                         <button type="button" class="btn btn-sm text-secondary px-3" data-range="30days" style="border-radius: 4px; font-size: 0.75rem;">近30天</button>
@@ -189,7 +189,7 @@
                                     <div class="col-6 col-md-4 col-lg">
                                         <div class="stat-card p-3" style="background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; height: 130px; position: relative;">
                                             <div class="d-flex justify-content-between align-items-start">
-                                                <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 500;">總充值 (含加錢)</span>
+                                                <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 500;">充值总金额</span>
                                                 <span id="card-dep-badge" class="badge bg-success-light text-success" style="font-size: 0.7rem; padding: 2px 6px;">▲ 0.0%</span>
                                             </div>
                                             <div class="mt-2" style="font-size: 1.25rem; font-weight: 700; color: #ffffff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" id="card-dep-val">0</div>
@@ -202,7 +202,7 @@
                                     <div class="col-6 col-md-4 col-lg">
                                         <div class="stat-card p-3" style="background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; height: 130px; position: relative;">
                                             <div class="d-flex justify-content-between align-items-start">
-                                                <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 500;">總提現 (含扣錢)</span>
+                                                <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 500;">提款总金额</span>
                                                 <span id="card-with-badge" class="badge bg-danger-light text-danger" style="font-size: 0.7rem; padding: 2px 6px;">▼ 0.0%</span>
                                             </div>
                                             <div class="mt-2" style="font-size: 1.25rem; font-weight: 700; color: #ffffff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" id="card-with-val">0</div>
@@ -215,7 +215,7 @@
                                     <div class="col-6 col-md-4 col-lg">
                                         <div class="stat-card p-3" style="background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; height: 130px; position: relative;">
                                             <div class="d-flex justify-content-between align-items-start">
-                                                <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 500;">新增用戶數</span>
+                                                <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 500;">新增用户数</span>
                                                 <span id="card-users-badge" class="badge bg-danger-light text-danger" style="font-size: 0.7rem; padding: 2px 6px;">▼ 0.0%</span>
                                             </div>
                                             <div class="mt-2" style="font-size: 1.25rem; font-weight: 700; color: #ffffff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" id="card-users-val">0</div>
@@ -228,7 +228,7 @@
                                     <div class="col-6 col-md-4 col-lg">
                                         <div class="stat-card p-3" style="background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; height: 130px; position: relative;">
                                             <div class="d-flex justify-content-between align-items-start">
-                                                <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 500;">彩票平台盈虧</span>
+                                                <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 500;">输赢总金额 </span>
                                                 <span id="card-lottery-badge" class="badge bg-success-light text-success" style="font-size: 0.7rem; padding: 2px 6px;">▲ 0.0%</span>
                                             </div>
                                             <div class="mt-2" style="font-size: 1.25rem; font-weight: 700; color: #10b981; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" id="card-lottery-val">+0</div>
@@ -241,7 +241,7 @@
                                     <div class="col-6 col-md-4 col-lg">
                                         <div class="stat-card p-3" style="background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; height: 130px; position: relative;">
                                             <div class="d-flex justify-content-between align-items-start">
-                                                <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 500;">三方平台盈虧</span>
+                                                <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 500;">输赢总金额 (三方)</span>
                                                 <span id="card-third-badge" class="badge bg-success-light text-success" style="font-size: 0.7rem; padding: 2px 6px;">▲ 0.0%</span>
                                             </div>
                                             <div class="mt-2" style="font-size: 1.25rem; font-weight: 700; color: #10b981; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" id="card-third-val">+0</div>
@@ -253,23 +253,30 @@
                                 </div>
 
                                 <!-- Row 2: 大盤趨勢總覽 -->
-                                <div class="card p-4 border-0 mb-4" style="background-color: #111625; border-radius: 12px;">
-                                    <div class="d-flex justify-content-between align-items-start mb-3 flex-wrap gap-2">
-                                        <div>
-                                            <h6 class="fw-bold mb-1 text-white">大盤趨勢總覽</h6>
-                                            <div id="trend-time-subtitle" style="font-size: 0.75rem; color: #94a3b8;">按日展示 · 共7天</div>
+                                <div class="card p-4 mb-4" style="background-color: #0d111c; border-radius: 12px; border: 1px solid #1f2937;">
+                                    <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+                                        <!-- Tabs -->
+                                        <div class="btn-group" role="group" id="trend-tabs" style="border: 1px solid #1f2937; border-radius: 8px; overflow: hidden; background-color: #0b0f19;">
+                                            <button type="button" class="btn text-white px-4 py-2 active" data-tab="amount" style="font-size: 0.85rem; font-weight: 500; background-color: #6366f1;">投注金额趋势</button>
+                                            <button type="button" class="btn text-secondary px-4 py-2" data-tab="count" style="font-size: 0.85rem; font-weight: 500; background-color: transparent;">投注次数趋势</button>
+                                            <button type="button" class="btn text-secondary px-4 py-2" data-tab="winloss" style="font-size: 0.85rem; font-weight: 500; background-color: transparent;">输赢金额</button>
                                         </div>
-                                        <div class="d-flex align-items-center gap-3">
-                                            <!-- Custom Legends -->
-                                            <div class="d-flex gap-2" id="trend-legend-container">
-                                                <button class="btn btn-sm d-flex align-items-center gap-2 px-3 py-1 text-white" id="legend-lottery" style="background-color: #1e293b; border-radius: 20px; font-size: 0.8rem; border: 1px solid #10b981;">
-                                                    <span style="width: 6px; height: 6px; border-radius: 50%; background-color: #10b981; display: inline-block;"></span>
-                                                    <span class="legend-text">彩票投注</span>
-                                                </button>
-                                                <button class="btn btn-sm d-flex align-items-center gap-2 px-3 py-1 text-white" id="legend-third" style="background-color: #1e293b; border-radius: 20px; font-size: 0.8rem; border: 1px solid #fb8c00;">
-                                                    <span style="width: 6px; height: 6px; border-radius: 50%; background-color: #fb8c00; display: inline-block;"></span>
-                                                    <span class="legend-text">三方投注</span>
-                                                </button>
+                                        
+                                        <!-- Range & Legends -->
+                                        <div class="d-flex align-items-center gap-4">
+                                            <div class="text-secondary d-flex align-items-center gap-2" style="font-size: 0.8rem;">
+                                                <i class="bi bi-calendar3"></i>
+                                                <span id="trend-time-subtitle">数据时间区间：近 7 天</span>
+                                            </div>
+                                            <div class="d-flex gap-3" id="trend-legend-container">
+                                                <div class="d-flex align-items-center gap-2">
+                                                    <span style="width: 12px; height: 3px; background-color: #818cf8; display: inline-block;"></span>
+                                                    <span class="text-white" style="font-size: 0.8rem;" id="legend-lottery-text">自主平台</span>
+                                                </div>
+                                                <div class="d-flex align-items-center gap-2">
+                                                    <span style="width: 12px; height: 3px; background-color: #fbbf24; display: inline-block;"></span>
+                                                    <span class="text-white" style="font-size: 0.8rem;" id="legend-third-text">三方平台</span>
+                                                </div>
                                             </div>
                                         </div>
                                     </div>
@@ -285,13 +292,13 @@
                                         <div class="card p-4 border-0 h-100" style="background-color: #111625; border-radius: 12px;">
                                             <div class="d-flex justify-content-between align-items-start mb-3">
                                                 <div>
-                                                    <h6 class="fw-bold mb-1 text-white">充值 / 提現對比</h6>
+                                                    <h6 class="fw-bold mb-1 text-white">充提对比</h6>
                                                     <div id="compare-time-subtitle" style="font-size: 0.75rem; color: #94a3b8;">按日展示，共7天</div>
                                                 </div>
                                                 <!-- Toggle Switch Group -->
                                                 <div class="btn-group btn-group-sm" role="group" style="background-color: #1e293b; border-radius: 6px; padding: 2px;">
-                                                    <button type="button" class="btn btn-sm text-white px-3 active" id="toggle-compare-amt" style="border-radius: 4px; font-size: 0.75rem;">金額</button>
-                                                    <button type="button" class="btn btn-sm text-secondary px-3" id="toggle-compare-count" style="border-radius: 4px; font-size: 0.75rem;">次數</button>
+                                                    <button type="button" class="btn btn-sm text-white px-3 active" id="toggle-compare-amt" style="border-radius: 4px; font-size: 0.75rem;">金额</button>
+                                                    <button type="button" class="btn btn-sm text-secondary px-3" id="toggle-compare-count" style="border-radius: 4px; font-size: 0.75rem;">次数</button>
                                                 </div>
                                             </div>
                                             <div style="height: 220px; width: 100%;">
@@ -303,8 +310,8 @@
                                     <div class="col-md-6">
                                         <div class="card p-4 border-0 h-100" style="background-color: #111625; border-radius: 12px;">
                                             <div>
-                                                <h6 class="fw-bold mb-1 text-white">新增用戶趨勢</h6>
-                                                <div id="new-users-subtitle" style="font-size: 0.75rem; color: #94a3b8;">累計 0 位新用戶</div>
+                                                <h6 class="fw-bold mb-1 text-white">新增用户趋势</h6>
+                                                <div id="new-users-subtitle" style="font-size: 0.75rem; color: #94a3b8;">累计 0 位新用户</div>
                                             </div>
                                             <div class="mt-3" style="height: 220px; width: 100%;">
                                                 <canvas id="new-users-trend-chart"></canvas>
@@ -723,36 +730,47 @@
                 });
             });
 
-            // June 2 to June 17 (older data up to 30 days)
-            for (let day = 14; day <= 29; day++) {
+            // Extra random data for all 30 days to make charts look dynamic and bouncy
+            for (let day = 0; day <= 29; day++) {
                 let dateStr = getPastDateString(day);
-                let numUsersToday = (day % 4 === 0) ? 2 : ((day % 3 === 0) ? 1 : 0);
+                let numUsersToday = Math.floor(Math.random() * 3) + 2; // 2 to 4 users
                 
-                for (let u = 0; u < 2; u++) {
-                    let memberName = `user_day_${day}_${u}`;
-                    let isNewUser = (u === 0 && numUsersToday > 0);
-                    let dep = Math.floor(500000 + Math.random() * 800000);
-                    let wit = Math.floor(20000 + Math.random() * 30000);
-                    let lotWin = Math.floor(-10000 + Math.random() * 8000);
-                    let thirdWin = Math.floor(-50000 + Math.random() * 40000);
+                // Alternate profit directions daily to ensure clean positive/negative values
+                let dayLotteryPlatformLoses = (day % 3 === 0);  // Every 3rd day, platform loses (user wins)
+                let dayThirdPlatformLoses = (day % 4 === 0);     // Every 4th day, platform loses (user wins)
+
+                for (let u = 0; u < numUsersToday; u++) {
+                    let memberName = `mock_user_${day}_${u}`;
+                    let isNewUser = (u === 0);
+                    let dep = Math.floor(20000 + Math.random() * 30000); // 20k to 50k
+                    let wit = Math.floor(10000 + Math.random() * 20000); // 10k to 30k
+                    
+                    let lotWinVal = Math.floor(5000 + Math.random() * 10000);
+                    let thirdWinVal = Math.floor(10000 + Math.random() * 15000);
+                    
+                    // lotWin/thirdWin is user win/loss. If platform loses, user wins (positive)
+                    let lotWin = dayLotteryPlatformLoses ? lotWinVal : -lotWinVal;
+                    let thirdWin = dayThirdPlatformLoses ? thirdWinVal : -thirdWinVal;
                     
                     dataList.push({
                         date: dateStr,
                         member: memberName,
                         isNew: isNewUser,
-                        depTimes: 1,
+                        depTimes: Math.floor(Math.random() * 2) + 1,
                         depManualTimes: 0,
                         depAmt: dep,
                         depManualAmt: 0,
-                        withTimes: 1,
+                        withTimes: Math.floor(Math.random() * 2),
                         withManualTimes: 0,
                         withAmt: wit,
                         withManualAmt: 0,
-                        lotteryBet: Math.abs(lotWin) * 5,
-                        lotteryValid: Math.abs(lotWin) * 5,
+                        lotteryBet: Math.floor(10000 + Math.random() * 20000),
+                        lotteryValid: Math.floor(10000 + Math.random() * 20000),
                         lotteryWinLoss: lotWin,
-                        thirdpartyBet: Math.abs(thirdWin) * 4,
-                        thirdpartyWinLoss: thirdWin
+                        thirdpartyBet: Math.floor(15000 + Math.random() * 25000),
+                        thirdpartyWinLoss: thirdWin,
+                        lotteryCount: Math.floor(Math.random() * 20) + 10,
+                        thirdpartyCount: Math.floor(Math.random() * 30) + 15
                     });
                 }
             }
@@ -769,7 +787,7 @@
             let currentPage = 1;
             const pageSize = 10;
             let activeCompareType = 'amount'; // 'amount' or 'count'
-            let activeTrendMetric = 'bet'; // 'bet' or 'winloss'
+            let activeTrendMetric = 'amount'; // 'amount', 'count', or 'winloss'
             let filteredList = [];
 
             // Global Chart instances
@@ -1009,6 +1027,8 @@
                 let dailyWithAmt = new Array(dateLabels.length).fill(0);
                 let dailyDepCount = new Array(dateLabels.length).fill(0);
                 let dailyWithCount = new Array(dateLabels.length).fill(0);
+                let dailyLotteryCount = new Array(dateLabels.length).fill(0);
+                let dailyThirdCount = new Array(dateLabels.length).fill(0);
 
                 dateLabels.forEach((dStr, idx) => {
                     let dayRows = currData.filter(r => r.date === dStr);
@@ -1018,6 +1038,11 @@
                         dailyThird[idx] += -(r.thirdpartyWinLoss || 0);
                         dailyLotteryBet[idx] += (r.lotteryBet || 0);
                         dailyThirdBet[idx] += (r.thirdpartyBet || 0);
+                        
+                        // Mock counts if they don't exist
+                        dailyLotteryCount[idx] += (r.lotteryCount || Math.floor((r.lotteryBet || 0) / 1000));
+                        dailyThirdCount[idx] += (r.thirdpartyCount || Math.floor((r.thirdpartyBet || 0) / 1000));
+                        
                         if (r.isNew) dailyNewUsers[idx]++;
                         dailyDepAmt[idx] += ((r.depAmt || 0) + (r.depManualAmt || 0));
                         dailyWithAmt[idx] += ((r.withAmt || 0) + (r.withManualAmt || 0));
@@ -1068,42 +1093,69 @@
                 }
 
                 // Render Subtitle Texts
-                $('#trend-time-subtitle').text(`按日展示 · 共${dateLabels.length}天`);
+                $('#trend-time-subtitle').text(`数据时间区间：近 ${dateLabels.length} 天`);
                 if (!onlyTrendChart) {
                     $('#compare-time-subtitle').text(`按日展示，共 ${dateLabels.length} 天`);
                     $('#new-users-subtitle').text(`累計 ${currNewUsers} 位新用戶`);
                 }
 
+                let trendDataLottery, trendDataThird;
+                if (activeTrendMetric === 'winloss') {
+                    trendDataLottery = dailyLottery;
+                    trendDataThird = dailyThird;
+                } else if (activeTrendMetric === 'count') {
+                    trendDataLottery = dailyLotteryCount;
+                    trendDataThird = dailyThirdCount;
+                } else {
+                    trendDataLottery = dailyLotteryBet;
+                    trendDataThird = dailyThirdBet;
+                }
+
                 // Render main "大盤趨勢總覽" Chart (Using separate Y-axes to support extreme changes)
                 let trendCanvas = document.getElementById('market-trend-chart');
                 if (trendCanvas) {
-                    let trendDataLottery = activeTrendMetric === 'winloss' ? dailyLottery : dailyLotteryBet;
-                    let trendDataThird = activeTrendMetric === 'winloss' ? dailyThird : dailyThirdBet;
-
-                    // Update legend text
-                    if (activeTrendMetric === 'winloss') {
-                        $('#legend-lottery .legend-text').text('彩票輸贏');
-                        $('#legend-third .legend-text').text('三方輸贏');
-                    } else {
-                        $('#legend-lottery .legend-text').text('彩票投注');
-                        $('#legend-third .legend-text').text('三方投注');
-                    }
 
                     if (marketTrendChart) {
                         // Update in-place
                         marketTrendChart.data.labels = dateLabels.map(d => d.substring(5));
                         marketTrendChart.data.datasets[0].data = dailyNet;
                         marketTrendChart.data.datasets[1].data = trendDataLottery;
-                        marketTrendChart.data.datasets[1].label = activeTrendMetric === 'winloss' ? '彩票輸贏' : '彩票投注';
+                        marketTrendChart.data.datasets[1].label = '自主平台';
                         marketTrendChart.data.datasets[2].data = trendDataThird;
-                        marketTrendChart.data.datasets[2].label = activeTrendMetric === 'winloss' ? '三方輸贏' : '三方投注';
+                        marketTrendChart.data.datasets[2].label = '三方平台';
+
+                        let isWinLoss = activeTrendMetric === 'winloss';
+                        
+                        marketTrendChart.data.datasets[1].type = isWinLoss ? 'bar' : 'line';
+                        marketTrendChart.data.datasets[2].type = isWinLoss ? 'bar' : 'line';
+                        marketTrendChart.data.datasets[1].backgroundColor = isWinLoss ? '#818cf8' : 'transparent';
+                        marketTrendChart.data.datasets[2].backgroundColor = isWinLoss ? '#fbbf24' : 'transparent';
+                        let maxAbs = 0;
+                        if (isWinLoss) {
+                            let max1 = Math.max(...trendDataLottery.map(Math.abs));
+                            let max2 = Math.max(...trendDataThird.map(Math.abs));
+                            maxAbs = Math.max(max1, max2) * 1.2;
+                            if (maxAbs === 0) maxAbs = 100;
+                        }
 
                         // Dynamic scale bounds update
-                        marketTrendChart.options.scales.yNet.min = dateLabels.length === 7 ? -15000 : undefined;
-                        marketTrendChart.options.scales.yNet.max = dateLabels.length === 7 ? 9000 : undefined;
-                        marketTrendChart.options.scales.yNet.ticks.stepSize = dateLabels.length === 7 ? 7566 : undefined;
+                        if (isWinLoss) {
+                            marketTrendChart.options.scales.yNet.min = -maxAbs;
+                            marketTrendChart.options.scales.yNet.max = maxAbs;
+                            marketTrendChart.options.scales.yLottery.min = -maxAbs;
+                            marketTrendChart.options.scales.yLottery.max = maxAbs;
+                            marketTrendChart.options.scales.yThird.min = -maxAbs;
+                            marketTrendChart.options.scales.yThird.max = maxAbs;
+                        } else {
+                            marketTrendChart.options.scales.yNet.min = undefined;
+                            marketTrendChart.options.scales.yNet.max = undefined;
+                            marketTrendChart.options.scales.yLottery.min = 0;
+                            marketTrendChart.options.scales.yLottery.max = undefined;
+                            marketTrendChart.options.scales.yThird.min = 0;
+                            marketTrendChart.options.scales.yThird.max = undefined;
+                        }
+                        
                         marketTrendChart.options.scales.x.ticks.maxTicksLimit = dateLabels.length > 7 ? 8 : undefined;
-
                         marketTrendChart.update();
                     } else {
                         let trendCtx = trendCanvas.getContext('2d');
@@ -1111,43 +1163,18 @@
                         lotGradient.addColorStop(0, 'rgba(16, 185, 129, 0.2)');
                         lotGradient.addColorStop(1, 'rgba(16, 185, 129, 0)');
 
-                        // Max points label plugin inside configuration
-                        const maxPointsLabelPlugin = {
-                            id: 'maxPointsLabel',
-                            afterDatasetsDraw(chart) {
-                                const { ctx, data } = chart;
-                                ctx.save();
-                                ctx.font = 'bold 11px sans-serif';
-                                ctx.textAlign = 'center';
-                                
-                                const june30Idx = data.labels.indexOf("06-30");
-                                if (june30Idx !== -1) {
-                                    const metaLottery = chart.getDatasetMeta(1);
-                                    const metaThird = chart.getDatasetMeta(2);
-                                    
-                                    if (metaLottery && metaLottery.data[june30Idx] && chart.isDatasetVisible(1)) {
-                                        const pt = metaLottery.data[june30Idx];
-                                        const val = data.datasets[1].data[june30Idx];
-                                        let text = (val >= 0 ? '+' : '') + (val / 10000).toFixed(1) + '萬';
-                                        ctx.fillStyle = '#10b981';
-                                        ctx.fillText(text, pt.x, pt.y - 12);
-                                    }
-                                    
-                                    if (metaThird && metaThird.data[june30Idx] && chart.isDatasetVisible(2)) {
-                                        const pt = metaThird.data[june30Idx];
-                                        const val = data.datasets[2].data[june30Idx];
-                                        let text = (val >= 0 ? '+' : '') + (val / 10000).toFixed(1) + '萬';
-                                        ctx.fillStyle = '#fb8c00';
-                                        ctx.fillText(text, pt.x, pt.y - 25);
-                                    }
-                                }
-                                ctx.restore();
-                            }
-                        };
+                        let isWinLoss = activeTrendMetric === 'winloss';
+                        let maxAbs = 0;
+                        if (isWinLoss) {
+                            let max1 = Math.max(...trendDataLottery.map(Math.abs));
+                            let max2 = Math.max(...trendDataThird.map(Math.abs));
+                            maxAbs = Math.max(max1, max2) * 1.2;
+                            if (maxAbs === 0) maxAbs = 100;
+                        }
 
                         marketTrendChart = new Chart(trendCtx, {
                             type: 'line',
-                            plugins: [maxPointsLabelPlugin],
+                            plugins: [],
                             data: {
                                 labels: dateLabels.map(d => d.substring(5)),
                                 datasets: [
@@ -1163,27 +1190,30 @@
                                         showLine: false
                                     },
                                     {
-                                        label: activeTrendMetric === 'winloss' ? '彩票輸贏' : '彩票投注',
+                                        label: '自主平台',
                                         data: trendDataLottery,
-                                        borderColor: '#10b981',
-                                        backgroundColor: lotGradient,
-                                        fill: true,
+                                        type: isWinLoss ? 'bar' : 'line',
+                                        borderColor: '#818cf8',
+                                        backgroundColor: isWinLoss ? '#818cf8' : 'transparent',
+                                        fill: false,
                                         yAxisID: 'yLottery',
                                         tension: 0.4,
-                                        borderWidth: 3,
-                                        pointRadius: 3,
-                                        pointHoverRadius: 6
+                                        borderWidth: 2,
+                                        pointRadius: 2,
+                                        pointHoverRadius: 5
                                     },
                                     {
-                                        label: activeTrendMetric === 'winloss' ? '三方輸贏' : '三方投注',
+                                        label: '三方平台',
                                         data: trendDataThird,
-                                        borderColor: '#fb8c00',
+                                        type: isWinLoss ? 'bar' : 'line',
+                                        borderColor: '#fbbf24',
+                                        backgroundColor: isWinLoss ? '#fbbf24' : 'transparent',
                                         fill: false,
                                         yAxisID: 'yThird',
                                         tension: 0.4,
-                                        borderWidth: 3,
-                                        pointRadius: 3,
-                                        pointHoverRadius: 6
+                                        borderWidth: 2,
+                                        pointRadius: 2,
+                                        pointHoverRadius: 5
                                     }
                                 ]
                             },
@@ -1214,46 +1244,38 @@
                                     yNet: {
                                         display: true,
                                         position: 'left',
-                                        grid: { drawOnChartArea: true, color: 'rgba(255, 255, 255, 0.05)' },
-                                        min: dateLabels.length === 7 ? -15000 : undefined,
-                                        max: dateLabels.length === 7 ? 9000 : undefined,
+                                        grid: { 
+                                            drawOnChartArea: true, 
+                                            color: function(context) {
+                                                if (context.tick.value === 0) return 'rgba(255, 255, 255, 0.2)'; // Emphasize zero line
+                                                return 'rgba(255, 255, 255, 0.05)';
+                                            }
+                                        },
+                                        min: isWinLoss ? -maxAbs : undefined,
+                                        max: isWinLoss ? maxAbs : undefined,
                                         ticks: {
                                             color: '#94a3b8',
                                             font: { size: 10 },
                                             callback: function(value) {
-                                                if (dateLabels.length === 7) {
-                                                    if (value === -14388) return '-1.4萬';
-                                                    if (value === -6822) return '-6,822';
-                                                    if (value === 744) return '744';
-                                                    if (value === 8311) return '8,311';
-                                                    return null;
-                                                }
                                                 // Dynamic ticks: format nicely
                                                 if (value >= 1000000) return (value / 1000000).toFixed(1) + 'M';
                                                 if (value >= 10000) return (value / 10000).toFixed(1) + '萬';
                                                 if (value <= -1000000) return (value / 1000000).toFixed(1) + 'M';
                                                 if (value <= -10000) return (value / 10000).toFixed(1) + '萬';
                                                 return value.toLocaleString();
-                                            },
-                                            stepSize: dateLabels.length === 7 ? 7566 : undefined
-                                        },
-                                        afterBuildTicks: function(axis) {
-                                            if (axis.chart.data.labels.length === 7) {
-                                                axis.ticks = [
-                                                    { value: -14388 },
-                                                    { value: -6822 },
-                                                    { value: 744 },
-                                                    { value: 8311 }
-                                                ];
                                             }
                                         }
                                     },
                                     yLottery: {
                                         display: false,
+                                        min: isWinLoss ? -maxAbs : 0,
+                                        max: isWinLoss ? maxAbs : undefined,
                                         grid: { drawOnChartArea: false }
                                     },
                                     yThird: {
                                         display: false,
+                                        min: isWinLoss ? -maxAbs : 0,
+                                        max: isWinLoss ? maxAbs : undefined,
                                         grid: { drawOnChartArea: false }
                                     },
                                     x: {
@@ -1310,13 +1332,13 @@
                                 labels: dateLabels.map(d => d.substring(5)),
                                 datasets: [
                                     {
-                                        label: '充值/加錢',
+                                        label: '充值',
                                         data: depData,
                                         backgroundColor: '#3b82f6',
                                         borderRadius: 4
                                     },
                                     {
-                                        label: '提現/扣錢',
+                                        label: '提款',
                                         data: withData,
                                         backgroundColor: '#475569',
                                         borderRadius: 4
@@ -1459,6 +1481,10 @@
             function doQuery() {
                 showDashboardLoading(function() {
                     let dateRangeStr = $('#daily-date-range').val();
+                    if (dateRangeStr) {
+                        // Normalize default picker separator ' - ' to standard tilde ' ~ '
+                        dateRangeStr = dateRangeStr.replace(' - ', ' ~ ');
+                    }
                     if (!dateRangeStr || dateRangeStr.indexOf(' ~ ') === -1) {
                         dateRangeStr = '2026-06-30 ~ 2026-07-06';
                     }
@@ -1491,6 +1517,25 @@
                 });
             }
 
+            // Bind trend tabs (amount, count, winloss)
+            $('#trend-tabs button').on('click', function() {
+                $('#trend-tabs button').removeClass('active text-white').addClass('text-secondary').css('background-color', 'transparent');
+                $(this).addClass('active text-white').removeClass('text-secondary').css('background-color', '#6366f1');
+                
+                activeTrendMetric = $(this).data('tab');
+                
+                let range = $('#dashboard-range-selector button.active').attr('data-range') || '7days';
+                let end = moment("2026-07-06", "YYYY-MM-DD");
+                let start = end.clone();
+                if (range === '7days') {
+                    start.subtract(6, 'days');
+                } else if (range === '30days') {
+                    start.subtract(29, 'days');
+                }
+                
+                updateDashboardAndCharts(`${start.format("YYYY-MM-DD")} ~ ${end.format("YYYY-MM-DD")}`, true);
+            });
+
             // Bind dashboard range selectors (7days, 30days)
             $('#dashboard-range-selector button').on('click', function() {
                 let range = $(this).attr('data-range');
@@ -1511,8 +1556,12 @@
                 // Update daterangepicker instance state if initialized
                 let picker = $('#daily-date-range').data('daterangepicker');
                 if (picker) {
+                    $('#daily-date-range').off('change');
                     picker.setStartDate(start.toDate());
                     picker.setEndDate(end.toDate());
+                    $('#daily-date-range').on('change', function() {
+                        doQuery();
+                    });
                 }
 
                 // Update active button state
@@ -1534,8 +1583,8 @@
                 doQuery();
             });
 
-            // Run initial query on page load
-            doQuery();
+            // Run initial query on page load by triggering '近7天' selector click
+            $('#dashboard-range-selector button[data-range="7days"]').trigger('click');
         });
     </script>
 </body>

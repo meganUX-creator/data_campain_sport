@@ -121,7 +121,6 @@
             <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
                 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
                     <h1 class="h2"> 救援金活动统计 </h1>
-                    
                 </div>
 
                 <!-- 救援金活动统计 -->
@@ -133,33 +132,39 @@
                         <div class="card-body">
                             <!-- Filters -->
                             <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
-                                <div style="width: 150px;">
-                                    <select class="form-select text-muted" id="status-filter">
+                                <div style="width: 130px;">
+                                    <select class="form-select text-muted" id="status-filter" style="font-size: 0.9rem;">
                                         <option value="" selected> 请选择状态 </option>
                                         <option value="applied"> 已申请 </option>
-                                        <option value="approved"> 已批准 </option>
-                                        <option value="rejected"> 已拒绝 </option>
-                                        <option value="pending"> 待处理 </option>
                                     </select>
                                 </div>
-                                <div style="width: 150px;">
-                                    <input type="text" class="form-control" placeholder="请输入活动编号">
+                                <div style="width: 140px;">
+                                    <input type="text" class="form-control" id="activity-id-filter" placeholder="请输入活动编号" style="font-size: 0.9rem;">
                                 </div>
-                                <div style="width: 150px;">
-                                    <input type="text" class="form-control" placeholder="请输入活动名称">
+                                <div style="width: 140px;">
+                                    <input type="text" class="form-control" id="activity-name-filter" placeholder="请输入活动名称" style="font-size: 0.9rem;">
                                 </div>
-                                <div style="width: 150px;">
-                                    <input type="text" class="form-control" placeholder="请输入会员账号">
+                                <div style="width: 140px;">
+                                    <input type="text" class="form-control" id="member-filter" placeholder="请输入会员账号" style="font-size: 0.9rem;">
                                 </div>
-                                <div style="width: 260px;">
-                                    <div class="input-group">
-                                        <span class="input-group-text bg-white border-end-0 text-muted"><i class="bi bi-calendar3"></i></span>
-                                        <input type="text" class="form-control border-start-0 ps-0" id="date-range" placeholder="活动结算时间">
+                                <div style="width: 130px;">
+                                    <select class="form-select text-muted" id="currency-filter" style="font-size: 0.9rem;">
+                                        <option value="" selected> 全部币别 </option>
+                                        <option value="RMB"> RMB </option>
+                                    </select>
+                                </div>
+                                <div class="d-flex align-items-center gap-2" style="font-size: 0.9rem;">
+                                    <span class="text-secondary ms-2" style="white-space: nowrap;">活动结算时间：</span>
+                                    <div style="width: 260px;">
+                                        <div class="input-group">
+                                            <span class="input-group-text bg-white border-end-0 text-muted"><i class="bi bi-calendar3"></i></span>
+                                            <input type="text" class="form-control border-start-0 ps-0 text-center" id="date-range" placeholder="活动结算时间" style="font-size: 0.9rem;">
+                                        </div>
                                     </div>
                                 </div>
                                 <div>
-                                    <button type="button" class="btn btn-primary px-3">
-                                        <i class="bi bi-search me-1"></i> 查询
+                                    <button type="button" class="btn btn-primary px-4 text-white" id="search-btn" style="font-size: 0.9rem; background-color: #3b82f6; border-color: #3b82f6;">
+                                        搜索
                                     </button>
                                 </div>
                             </div>
@@ -172,9 +177,11 @@
                                 <table class="table table-bordered table-hover align-middle text-center" id="rescue-fund-table" style="font-size: 0.9rem;">
                                     <thead class="table-light">
                                         <tr>
+                                            <th style="width: 50px;"></th>
                                             <th> 活动编号 </th>
                                             <th> 活动名称 </th>
                                             <th> 会员 </th>
+                                            <th> 币种 </th>
                                             <th class="sortable" data-column="actual-win-loss" style="cursor: pointer; user-select: none;">
                                                 实际输赢(含退水) 
                                                 <i class="bi bi-arrow-down-up text-muted ms-1" style="font-size: 0.8rem; display: inline-block; transform: scaleX(-1); vertical-align: middle;"></i>
@@ -190,104 +197,124 @@
                                     </thead>
                                     <tbody>
                                         <tr>
+                                            <td> 1 </td>
+                                            <td> 396 </td>
+                                            <td> 救援金相同設備獎金&lt;審核 </td>
+                                            <td> rmbtest3 </td>
+                                            <td> RMB </td>
+                                            <td class="amount-cell"> -364.45 </td>
+                                            <td class="amount-cell"> 555 </td>
+                                            <td> - </td>
+                                            <td> <span class="badge" style="background-color: #ecfdf5; color: #10b981; border: 1px solid #a7f3d0; font-size: 0.75rem; padding: 4px 8px;"> 已申请 </span> </td>
+                                            <td> <a href="#" class="btn-link text-primary text-decoration-none fw-bold" style="font-size: 0.85rem;"> 查看详情信息 </a> </td>
+                                        </tr>
+                                        <tr>
+                                            <td> 2 </td>
+                                            <td> 396 </td>
+                                            <td> 救援金相同設備獎金&lt;審核 </td>
+                                            <td> rmbtest1 </td>
+                                            <td> RMB </td>
+                                            <td class="amount-cell"> -94.46 </td>
+                                            <td class="amount-cell"> 555 </td>
+                                            <td> - </td>
+                                            <td> <span class="badge" style="background-color: #ecfdf5; color: #10b981; border: 1px solid #a7f3d0; font-size: 0.75rem; padding: 4px 8px;"> 已申请 </span> </td>
+                                            <td> <a href="#" class="btn-link text-primary text-decoration-none fw-bold" style="font-size: 0.85rem;"> 查看详情信息 </a> </td>
+                                        </tr>
+                                        <tr>
+                                            <td> 3 </td>
+                                            <td> 395 </td>
+                                            <td> 救援金相同設備自動發放 </td>
+                                            <td> rmbtest3 </td>
+                                            <td> RMB </td>
+                                            <td class="amount-cell"> -364.45 </td>
+                                            <td class="amount-cell"> 88 </td>
+                                            <td> - </td>
+                                            <td> <span class="badge" style="background-color: #ecfdf5; color: #10b981; border: 1px solid #a7f3d0; font-size: 0.75rem; padding: 4px 8px;"> 已申请 </span> </td>
+                                            <td> <a href="#" class="btn-link text-primary text-decoration-none fw-bold" style="font-size: 0.85rem;"> 查看详情信息 </a> </td>
+                                        </tr>
+                                        <tr>
+                                            <td> 4 </td>
+                                            <td> 395 </td>
+                                            <td> 救援金相同設備自動發放 </td>
+                                            <td> rmbtest1 </td>
+                                            <td> RMB </td>
+                                            <td class="amount-cell"> -94.46 </td>
+                                            <td class="amount-cell"> 88 </td>
+                                            <td> - </td>
+                                            <td> <span class="badge" style="background-color: #ecfdf5; color: #10b981; border: 1px solid #a7f3d0; font-size: 0.75rem; padding: 4px 8px;"> 已申请 </span> </td>
+                                            <td> <a href="#" class="btn-link text-primary text-decoration-none fw-bold" style="font-size: 0.85rem;"> 查看详情信息 </a> </td>
+                                        </tr>
+                                        <tr>
+                                            <td> 5 </td>
+                                            <td> 396 </td>
+                                            <td> 救援金相同設備獎金&lt;審核 </td>
+                                            <td> rmbtest1 </td>
+                                            <td> RMB </td>
+                                            <td class="amount-cell"> -124.66 </td>
+                                            <td class="amount-cell"> 555 </td>
+                                            <td> - </td>
+                                            <td> <span class="badge" style="background-color: #ecfdf5; color: #10b981; border: 1px solid #a7f3d0; font-size: 0.75rem; padding: 4px 8px;"> 已申请 </span> </td>
+                                            <td> <a href="#" class="btn-link text-primary text-decoration-none fw-bold" style="font-size: 0.85rem;"> 查看详情信息 </a> </td>
+                                        </tr>
+                                        <tr>
+                                            <td> 6 </td>
+                                            <td> 396 </td>
+                                            <td> 救援金相同設備獎金&lt;審核 </td>
+                                            <td> rmbtest3 </td>
+                                            <td> RMB </td>
+                                            <td class="amount-cell"> -213.55 </td>
+                                            <td class="amount-cell"> 555 </td>
+                                            <td> - </td>
+                                            <td> <span class="badge" style="background-color: #ecfdf5; color: #10b981; border: 1px solid #a7f3d0; font-size: 0.75rem; padding: 4px 8px;"> 已申请 </span> </td>
+                                            <td> <a href="#" class="btn-link text-primary text-decoration-none fw-bold" style="font-size: 0.85rem;"> 查看详情信息 </a> </td>
+                                        </tr>
+                                        <tr>
+                                            <td> 7 </td>
+                                            <td> 395 </td>
+                                            <td> 救援金相同設備自動發放 </td>
+                                            <td> rmbtest1 </td>
+                                            <td> RMB </td>
+                                            <td class="amount-cell"> -124.66 </td>
+                                            <td class="amount-cell"> 88 </td>
+                                            <td> - </td>
+                                            <td> <span class="badge" style="background-color: #ecfdf5; color: #10b981; border: 1px solid #a7f3d0; font-size: 0.75rem; padding: 4px 8px;"> 已申请 </span> </td>
+                                            <td> <a href="#" class="btn-link text-primary text-decoration-none fw-bold" style="font-size: 0.85rem;"> 查看详情信息 </a> </td>
+                                        </tr>
+                                        <tr>
+                                            <td> 8 </td>
+                                            <td> 395 </td>
+                                            <td> 救援金相同設備自動發放 </td>
+                                            <td> rmbtest3 </td>
+                                            <td> RMB </td>
+                                            <td class="amount-cell"> -213.55 </td>
+                                            <td class="amount-cell"> 88 </td>
+                                            <td> - </td>
+                                            <td> <span class="badge" style="background-color: #ecfdf5; color: #10b981; border: 1px solid #a7f3d0; font-size: 0.75rem; padding: 4px 8px;"> 已申请 </span> </td>
+                                            <td> <a href="#" class="btn-link text-primary text-decoration-none fw-bold" style="font-size: 0.85rem;"> 查看详情信息 </a> </td>
+                                        </tr>
+                                        <tr>
+                                            <td> 9 </td>
                                             <td> 396 </td>
                                             <td> 救援金相同設備獎金&lt;審核 </td>
                                             <td> martyrmb001 </td>
+                                            <td> RMB </td>
                                             <td class="amount-cell"> -222.23 </td>
                                             <td class="amount-cell"> 555 </td>
                                             <td> - </td>
-                                            <td> <span class="badge bg-warning"> 已申请 </span> </td>
-                                            <td> <a href="#" class="btn btn-sm btn-outline-primary"> 查看详情信息 </a> </td>
+                                            <td> <span class="badge" style="background-color: #ecfdf5; color: #10b981; border: 1px solid #a7f3d0; font-size: 0.75rem; padding: 4px 8px;"> 已申请 </span> </td>
+                                            <td> <a href="#" class="btn-link text-primary text-decoration-none fw-bold" style="font-size: 0.85rem;"> 查看详情信息 </a> </td>
                                         </tr>
                                         <tr>
+                                            <td> 10 </td>
                                             <td> 395 </td>
                                             <td> 救援金相同設備自動發放 </td>
                                             <td> martyrmb001 </td>
+                                            <td> RMB </td>
                                             <td class="amount-cell"> -222.23 </td>
                                             <td class="amount-cell"> 88 </td>
                                             <td> - </td>
-                                            <td> <span class="badge bg-warning"> 已申请 </span> </td>
-                                            <td> <a href="#" class="btn btn-sm btn-outline-primary"> 查看详情信息 </a> </td>
-                                        </tr>
-                                        <tr>
-                                            <td> 260 </td>
-                                            <td> test救援 </td>
-                                            <td> mousememvn </td>
-                                            <td class="amount-cell"> -231.37 </td>
-                                            <td class="amount-cell"> 5,000 </td>
-                                            <td> - </td>
-                                            <td> <span class="badge bg-warning"> 已申请 </span> </td>
-                                            <td> <a href="#" class="btn btn-sm btn-outline-primary"> 查看详情信息 </a> </td>
-                                        </tr>
-                                        <tr>
-                                            <td> 396 </td>
-                                            <td> 救援金相同設備獎金&lt;審核 </td>
-                                            <td> rmbtest2 </td>
-                                            <td class="amount-cell"> -1,156.15 </td>
-                                            <td class="amount-cell"> 555 </td>
-                                            <td> - </td>
-                                            <td> <span class="badge bg-warning"> 已申请 </span> </td>
-                                            <td> <a href="#" class="btn btn-sm btn-outline-primary"> 查看详情信息 </a> </td>
-                                        </tr>
-                                        <tr>
-                                            <td> 395 </td>
-                                            <td> 救援金相同設備自動發放 </td>
-                                            <td> rmbtest2 </td>
-                                            <td class="amount-cell"> -1,156.15 </td>
-                                            <td class="amount-cell"> 88 </td>
-                                            <td> - </td>
-                                            <td> <span class="badge bg-warning"> 已申请 </span> </td>
-                                            <td> <a href="#" class="btn btn-sm btn-outline-primary"> 查看详情信息 </a> </td>
-                                        </tr>
-                                        <tr>
-                                            <td> 260 </td>
-                                            <td> test救援 </td>
-                                            <td> SLV20260202A </td>
-                                            <td class="amount-cell"> -4,226.61 </td>
-                                            <td class="amount-cell"> 100,000 </td>
-                                            <td> - </td>
-                                            <td> <span class="badge bg-warning"> 已申请 </span> </td>
-                                            <td> <a href="#" class="btn btn-sm btn-outline-primary"> 查看详情信息 </a> </td>
-                                        </tr>
-                                        <tr>
-                                            <td> 260 </td>
-                                            <td> test救援 </td>
-                                            <td> chrisTest1 </td>
-                                            <td class="amount-cell"> -119,851.92 </td>
-                                            <td class="amount-cell"> 100,000 </td>
-                                            <td> - </td>
-                                            <td> <span class="badge bg-warning"> 已申请 </span> </td>
-                                            <td> <a href="#" class="btn btn-sm btn-outline-primary"> 查看详情信息 </a> </td>
-                                        </tr>
-                                        <tr>
-                                            <td> 260 </td>
-                                            <td> test救援 </td>
-                                            <td> mousememvn </td>
-                                            <td class="amount-cell"> -207,150.29 </td>
-                                            <td class="amount-cell"> 100,000 </td>
-                                            <td> - </td>
-                                            <td> <span class="badge bg-warning"> 已申请 </span> </td>
-                                            <td> <a href="#" class="btn btn-sm btn-outline-primary"> 查看详情信息 </a> </td>
-                                        </tr>
-                                        <tr>
-                                            <td> 260 </td>
-                                            <td> test救援 </td>
-                                            <td> SLV20260202B </td>
-                                            <td class="amount-cell"> -15,200 </td>
-                                            <td class="amount-cell"> 100,000 </td>
-                                            <td> - </td>
-                                            <td> <span class="badge bg-warning"> 已申请 </span> </td>
-                                            <td> <a href="#" class="btn btn-sm btn-outline-primary"> 查看详情信息 </a> </td>
-                                        </tr>
-                                        <tr>
-                                            <td> 260 </td>
-                                            <td> test救援 </td>
-                                            <td> SLV20260626A </td>
-                                            <td class="amount-cell"> -70,000 </td>
-                                            <td class="amount-cell"> 100,000 </td>
-                                            <td> - </td>
-                                            <td> <span class="badge bg-warning"> 已申请 </span> </td>
-                                            <td> <a href="#" class="btn btn-sm btn-outline-primary"> 查看详情信息 </a> </td>
+                                            <td> <span class="badge" style="background-color: #ecfdf5; color: #10b981; border: 1px solid #a7f3d0; font-size: 0.75rem; padding: 4px 8px;"> 已申请 </span> </td>
+                                            <td> <a href="#" class="btn-link text-primary text-decoration-none fw-bold" style="font-size: 0.85rem;"> 查看详情信息 </a> </td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -326,5 +353,68 @@
     <script src="https://cdn.jsdelivr.net/npm/moment@2.29.4/moment.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/daterangepicker@3.1.0/daterangepicker.min.js"></script>
     <script src="js/main.js"></script>
+    <script>
+        $(document).ready(function() {
+            var initialStart = moment('2026-06-30', 'YYYY-MM-DD');
+            var initialEnd = moment('2026-07-06', 'YYYY-MM-DD');
+            $('#date-range').val(initialStart.format('YYYY-MM-DD') + ' ~ ' + initialEnd.format('YYYY-MM-DD'));
+            
+            if ($('#date-range').data('daterangepicker')) {
+                $('#date-range').data('daterangepicker').setStartDate(initialStart);
+                $('#date-range').data('daterangepicker').setEndDate(initialEnd);
+            }
+
+            // Simple search filtering
+            function filterTable() {
+                var status = $('#status-filter').val();
+                var activityId = $('#activity-id-filter').val().trim().toLowerCase();
+                var activityName = $('#activity-name-filter').val().trim().toLowerCase();
+                var member = $('#member-filter').val().trim().toLowerCase();
+                var currency = $('#currency-filter').val();
+                
+                var dateRangeStr = $('#date-range').val();
+                if (dateRangeStr) {
+                    dateRangeStr = dateRangeStr.replace(' - ', ' ~ ');
+                }
+
+                var hasData = false;
+                var visibleCount = 0;
+                $('tbody tr').each(function() {
+                    var $row = $(this);
+                    
+                    var rowId = $row.find('td:eq(1)').text().trim().toLowerCase();
+                    var rowName = $row.find('td:eq(2)').text().trim().toLowerCase();
+                    var rowMember = $row.find('td:eq(3)').text().trim().toLowerCase();
+                    var rowCurrency = $row.find('td:eq(4)').text().trim().toLowerCase();
+                    
+                    var matchId = !activityId || rowId.indexOf(activityId) !== -1;
+                    var matchName = !activityName || rowName.indexOf(activityName) !== -1;
+                    var matchMember = !member || rowMember.indexOf(member) !== -1;
+                    var matchCurrency = !currency || rowCurrency === currency.toLowerCase();
+                    
+                    if (matchId && matchName && matchMember && matchCurrency) {
+                        $row.show();
+                        hasData = true;
+                        visibleCount++;
+                        // Update index column
+                        $row.find('td:eq(0)').text(visibleCount);
+                    } else {
+                        $row.hide();
+                    }
+                });
+                
+                $('.card-body').find('.d-flex.justify-content-end.align-items-center span').text(`共 ${visibleCount} 条`);
+            }
+
+            $('#search-btn').on('click', function(e) {
+                e.preventDefault();
+                filterTable();
+            });
+
+            $('#date-range').on('apply.daterangepicker change', function() {
+                filterTable();
+            });
+        });
+    </script>
 </body>
 </html>
