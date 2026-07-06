@@ -7,88 +7,129 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" />
     <link href="css/styles.css" rel="stylesheet">
+    <style>
+        .blacklist-nav-tabs .nav-link {
+            color: #64748b;
+            background: transparent;
+            border: none;
+            border-bottom: 3px solid transparent;
+            transition: all 0.2s ease;
+            font-size: 0.95rem;
+        }
+        .blacklist-nav-tabs .nav-link:hover {
+            color: #3b82f6;
+            border-color: transparent;
+        }
+        .blacklist-nav-tabs .nav-link.active {
+            color: #3b82f6 !important;
+            background: transparent !important;
+            border-bottom: 3px solid #3b82f6 !important;
+        }
+    </style>
 </head>
 <body>
     <div class="container-fluid">
         <div class="row">
             <!-- Sidebar -->
-            <nav class="col-md-3 col-lg-2 d-md-block bg-dark sidebar collapse">
+            <nav class="col-md-3 col-lg-2 d-md-block bg-white border-end sidebar collapse">
                 <div class="sidebar-sticky pt-3">
                     <div class="sidebar-header text-center mb-4">
-                        <i class="bi bi-graph-up-arrow text-info fs-2"></i>
-                        <h5 class="text-white mt-2">活动数据分析系统</h5>
+                        <i class="bi bi-graph-up-arrow text-primary fs-2"></i>
+                        <h5 class="text-dark mt-2 fw-bold" style="font-size: 1rem;">體育活动数据分析系统</h5>
                     </div>
                     
-                                        <ul class="nav flex-column">
+                    <ul class="nav flex-column">
+                        <!-- Group 1: 新版活動配置 -->
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="daily-prize-list.html">
-                                <i class="bi bi-gift-fill me-2"></i>
-                                每日活动奖品列表
+                            <a class="nav-link sidebar-group-header d-flex justify-content-between align-items-center" href="#" data-bs-toggle="collapse" data-bs-target="#newActivityConfig" aria-expanded="true">
+                                <span>
+                                    <i class="bi bi-ticket-perforated me-2"></i>
+                                    新版活動配置
+                                </span>
+                                <i class="bi bi-chevron-up" style="font-size: 0.8rem;"></i>
                             </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-white dropdown-toggle" href="#" data-bs-toggle="collapse" data-bs-target="#activityEffectiveness" aria-expanded="false">
-                                <i class="bi bi-graph-up-arrow me-2"></i>
-                                活动效果
-                            </a>
-                            <div class="collapse" id="activityEffectiveness">
-                                <ul class="nav flex-column ps-3">
+                            <div class="collapse show" id="newActivityConfig">
+                                <ul class="nav flex-column">
                                     <li class="nav-item">
-                                        <a class="nav-link text-white" href="daily-data.html">
-                                            <i class="bi bi-list-ul me-2"></i>
-                                            每日数据统计
-                                        </a>
+                                        <a class="nav-link ps-4" href="index.html">活動列表管理</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a class="nav-link text-white" href="activity-data.html">
-                                            <i class="bi bi-graph-up me-2"></i>
-                                            活动数据统计
-                                        </a>
+                                        <a class="nav-link ps-4" href="#">優惠碼活動管理</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a class="nav-link text-white" href="reward-data.html">
-                                            <i class="bi bi-award-fill me-2"></i>
-                                            活动奖励统计
-                                        </a>
+                                        <a class="nav-link ps-4" href="daily-prize-list.html">每日活動獎品列表</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a class="nav-link text-white" href="claimed-rewards.html">
-                                            <i class="bi bi-check-circle-fill me-2"></i>
-                                            已领取活动奖励统计
-                                        </a>
+                                        <a class="nav-link ps-4" href="#">派獎審核</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a class="nav-link text-white" href="withdrawal-data.html">
-                                            <i class="bi bi-currency-dollar me-2"></i>
-                                            提现活动统计
-                                        </a>
+                                        <a class="nav-link ps-4 active" href="blacklist.html">活動黑名單</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a class="nav-link text-white" href="cycle-statistics.html">
-                                            <i class="bi bi-calendar-fill me-2"></i>
-                                            活动周期统计
-                                        </a>
+                                        <a class="nav-link ps-4" href="#">提現活動管理</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a class="nav-link text-white" href="rescue-fund.html">
-                                            <i class="bi bi-heart-pulse-fill me-2"></i>
-                                            救援金活动统计
-                                        </a>
+                                        <a class="nav-link ps-4" href="#">免費券管理</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-4" href="invitation-management.html">邀請活動管理</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-4" href="#">活動類別管理</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-4" href="#">輪播圖素材管理</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-4" href="#">活動素材圖管理</a>
                                     </li>
                                 </ul>
                             </div>
                         </li>
+                        
+                        <!-- Group 2: 活動效果 -->
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="blacklist.html">
-                                <i class="bi bi-shield-x me-2"></i>
-                                活动黑名单
+                            <a class="nav-link sidebar-group-header d-flex justify-content-between align-items-center" href="#" data-bs-toggle="collapse" data-bs-target="#activityEffectiveness" aria-expanded="true">
+                                <span>
+                                    <i class="bi bi-bar-chart-line me-2"></i>
+                                    活動效果
+                                </span>
+                                <i class="bi bi-chevron-up" style="font-size: 0.8rem;"></i>
                             </a>
+                            <div class="collapse show" id="activityEffectiveness">
+                                <ul class="nav flex-column">
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-4" href="daily-data.html">每日數據統計</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-4" href="activity-data.html">活動數據統計</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-4" href="reward-data.html">活動獎勵統計</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-4" href="claimed-rewards.html">充值活动统计</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-4" href="withdrawal-data.html">提現活動統計</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-4" href="rescue-fund.html">救援金活動統計</a>
+                                    </li>
+                                </ul>
+                            </div>
                         </li>
+                    
+                        <!-- Group 3: 任务中心管理 -->
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="invitation-management.html">
-                                <i class="bi bi-people-fill me-2"></i>
-                                邀请活动管理
+                            <a class="nav-link sidebar-group-header d-flex justify-content-between align-items-center" href="#">
+                                <span>
+                                    <i class="bi bi-bullseye me-2"></i>
+                                    任务中心管理
+                                </span>
+                                <span class="badge bg-danger rounded-pill">1170</span>
                             </a>
                         </li>
                     </ul>
@@ -99,131 +140,254 @@
             <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
                 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
                     <h1 class="h2">活动黑名单</h1>
-                    <div class="btn-toolbar mb-2 mb-md-0">
-                        <div class="btn-group me-2">
-                            <button type="button" class="btn btn-sm btn-outline-secondary">导出</button>
-                            <button type="button" class="btn btn-sm btn-outline-secondary">打印</button>
-                        </div>
-                    </div>
+                    
                 </div>
 
                 <!-- 活动黑名单 -->
                 <section class="content-section">
-                    <div class="card">
-                        <div class="card-header">
-                            <h5 class="card-title">活动黑名单</h5>
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-header bg-white p-0 border-bottom">
+                            <ul class="nav nav-tabs blacklist-nav-tabs border-bottom-0 px-3" id="blacklistTabs" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active px-4 py-3 fw-bold" id="user-tab" data-bs-toggle="tab" data-bs-target="#user-pane" type="button" role="tab" aria-controls="user-pane" aria-selected="true" style="border-radius: 0;">用户黑名单</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link px-4 py-3 fw-bold" id="agent-tab" data-bs-toggle="tab" data-bs-target="#agent-pane" type="button" role="tab" aria-controls="agent-pane" aria-selected="false" style="border-radius: 0;">代理黑名单</button>
+                                </li>
+                            </ul>
                         </div>
-                        <div class="card-body">
-                            <!-- Filters -->
-                            <div class="row g-3 mb-4">
-                                <div class="col-md-2">
-                                    <select class="form-select" id="blacklist-currency-filter">
-                                        <option value="" selected> 全部币种 </option>
-                                        <option value="CNY"> CNY </option>
-                                        <option value="USD"> USD </option>
-                                        <option value="EUR"> EUR </option>
-                                        <option value="THB"> THB </option>
-                                    </select>
-                                </div>
-                                <div class="col-md-3">
-                                    <input type="text" class="form-control" placeholder="用户ID">
-                                </div>
-                                <div class="col-md-4">
-                                    <div class="input-group">
-                                        <span class="input-group-text bg-white border-end-0"><i class="bi bi-calendar-range"></i></span>
-                                        <input type="text" class="form-control border-start-0" id="blacklist-date-range" placeholder="黑名单日期范围">
+                        
+                        <div class="card-body p-4">
+                            <div class="tab-content" id="blacklistTabContent">
+                                <!-- Tab 1: 用户黑名单 -->
+                                <div class="tab-pane fade show active" id="user-pane" role="tabpanel" aria-labelledby="user-tab">
+                                    <!-- Filters -->
+                                    <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+                                        <div>
+                                            <button type="button" class="btn btn-primary px-3 shadow-sm" style="background-color: #3b82f6; border-color: #3b82f6; font-size: 0.9rem;">新增黑名单</button>
+                                        </div>
+                                        <div style="width: 200px;">
+                                            <input type="text" class="form-control" placeholder="会员名" id="user-filter-member" style="font-size: 0.9rem;">
+                                        </div>
+                                        <div style="width: 200px;">
+                                            <input type="text" class="form-control" placeholder="代理账号" id="user-filter-agent" style="font-size: 0.9rem;">
+                                        </div>
+                                        <div style="width: 180px;">
+                                            <select class="form-select text-muted" id="user-filter-type" style="font-size: 0.9rem;">
+                                                <option value="" selected>黑名单类型</option>
+                                                <option value="VIP特权">VIP特权</option>
+                                                <option value="连续性活动">连续性活动</option>
+                                                <option value="每日登录">每日登录</option>
+                                                <option value="定期宝箱">定期宝箱</option>
+                                                <option value="下载有奖">下载有奖</option>
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <button type="button" class="btn btn-primary px-3 btn-search-user shadow-sm" style="background-color: #3b82f6; border-color: #3b82f6; font-size: 0.9rem;">搜索</button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Table -->
+                                    <div class="table-responsive">
+                                        <table class="table table-bordered table-hover align-middle text-center" style="font-size: 0.9rem;">
+                                            <thead class="table-light">
+                                                <tr>
+                                                    <th class="py-3 text-muted fw-bold">创建时间</th>
+                                                    <th class="py-3 text-muted fw-bold">黑名单类型</th>
+                                                    <th class="py-3 text-muted fw-bold">上级代理</th>
+                                                    <th class="py-3 text-muted fw-bold">会员ID</th>
+                                                    <th class="py-3 text-muted fw-bold">用户账号</th>
+                                                    <th class="py-3 text-muted fw-bold">操作</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody style="color: #475569;" id="user-blacklist-tbody">
+                                                <tr>
+                                                    <td class="py-3">2026-07-03 01:51:38</td>
+                                                    <td>VIP特权</td>
+                                                    <td>DLJPY2025WWWW</td>
+                                                    <td>10179392</td>
+                                                    <td>yujubn001</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="py-3">2026-07-03 01:51:38</td>
+                                                    <td>VIP特权</td>
+                                                    <td>DLJPY2025WWWW</td>
+                                                    <td>10179394</td>
+                                                    <td>yujuba001</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="py-3">2026-06-11 05:35:10</td>
+                                                    <td>连续性活动</td>
+                                                    <td>SLDLHK2026</td>
+                                                    <td>10178313</td>
+                                                    <td>SLHK20260323A</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="py-3">2026-06-11 05:35:10</td>
+                                                    <td>连续性活动</td>
+                                                    <td>SLDLHK2026</td>
+                                                    <td>10178312</td>
+                                                    <td>SLHKD2026A</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="py-3">2026-06-11 05:35:10</td>
+                                                    <td>每日登录</td>
+                                                    <td>SLDLHK2026</td>
+                                                    <td>10178312</td>
+                                                    <td>SLHKD2026A</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="py-3">2025-11-06 23:15:22</td>
+                                                    <td>定期宝箱</td>
+                                                    <td>SLDLR2025A</td>
+                                                    <td>10176602</td>
+                                                    <td>SLR20251107E</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="py-3">2025-07-31 04:11:04</td>
+                                                    <td>下载有奖</td>
+                                                    <td>CHINA_USD_dl</td>
+                                                    <td>14379</td>
+                                                    <td>t073115</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="py-3">2025-07-27 22:58:55</td>
+                                                    <td>下载有奖</td>
+                                                    <td>JPN_JPY_dl</td>
+                                                    <td>14242</td>
+                                                    <td>t072802</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="py-3">2025-06-10 04:04:54</td>
+                                                    <td>定期宝箱</td>
+                                                    <td>EVEMYR001</td>
+                                                    <td>13356</td>
+                                                    <td>yum694</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="py-3">2025-06-09 05:47:55</td>
+                                                    <td>定期宝箱</td>
+                                                    <td>EV0_DL2_RMB001</td>
+                                                    <td>7415</td>
+                                                    <td>chrisrmb01</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <!-- Pagination -->
+                                    <div class="d-flex justify-content-end align-items-center gap-3 mt-4 text-secondary" style="font-size: 0.9rem;">
+                                        <span class="user-blacklist-total">共 15 条</span>
+                                        <nav aria-label="Page navigation">
+                                            <ul class="pagination pagination-sm mb-0 align-items-center" style="--bs-pagination-border-width: 0; --bs-pagination-bg: transparent; --bs-pagination-active-bg: transparent; --bs-pagination-active-color: #0d6efd; --bs-pagination-hover-bg: transparent;">
+                                                <li class="page-item me-2">
+                                                    <a class="page-link text-secondary p-0" href="#" aria-label="Previous">
+                                                        <i class="bi bi-chevron-left"></i>
+                                                    </a>
+                                                </li>
+                                                <li class="page-item active me-2">
+                                                    <a class="page-link fw-bold px-2 py-0" href="#">1</a>
+                                                </li>
+                                                <li class="page-item me-2">
+                                                    <a class="page-link text-dark px-2 py-0" href="#">2</a>
+                                                </li>
+                                                <li class="page-item">
+                                                    <a class="page-link text-secondary p-0" href="#" aria-label="Next">
+                                                        <i class="bi bi-chevron-right"></i>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </nav>
                                     </div>
                                 </div>
-                                <div class="col-md-3 d-flex">
-                                    <button type="button" class="btn btn-primary me-2 flex-grow-1">
-                                        <i class="bi bi-search me-1"></i> 查询
-                                    </button>
-                                    <button type="button" class="btn btn-outline-secondary">
-                                        <i class="bi bi-arrow-counterclockwise"></i>
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="table-responsive">
-                                <table class="table table-striped table-hover">
-                                    <thead>
-                                        <tr>
-                                            <th>用户ID</th>
-                                            <th>原因</th>
-                                            <th>黑名单日期</th>
-                                            <th>状态</th>
-                                            <th>操作</th>
-                                            <th>币种</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td> USR010 </td>
-                                            <td> 多重账号 </td>
-                                            <td> 2025-04-15 </td>
-                                            <td> <span class="badge bg-danger"> 已封禁 </span> </td>
-                                            <td> <button class="btn btn-sm btn-outline-primary"> 审核 </button> </td>
-                                            <td> CNY </td>
-                                        </tr>
-                                        <tr>
-                                            <td> USR011 </td>
-                                            <td> 欺诈行为 </td>
-                                            <td> 2025-04-12 </td>
-                                            <td> <span class="badge bg-danger"> 已封禁 </span> </td>
-                                            <td> <button class="btn btn-sm btn-outline-primary"> 审核 </button> </td>
-                                            <td> CNY </td>
-                                        </tr>
-                                        <tr>
-                                            <td> USR012 </td>
-                                            <td> 违反条款 </td>
-                                            <td> 2025-04-10 </td>
-                                            <td> <span class="badge bg-warning"> 审核中 </span> </td>
-                                            <td> <button class="btn btn-sm btn-outline-primary"> 审核 </button> </td>
-                                            <td> CNY </td>
-                                        </tr>
-                                        <tr>
-                                            <td> USR013 </td>
-                                            <td> 作弊行为 </td>
-                                            <td> 2025-04-08 </td>
-                                            <td> <span class="badge bg-danger"> 已封禁 </span> </td>
-                                            <td> <button class="btn btn-sm btn-outline-primary"> 审核 </button> </td>
-                                            <td> CNY </td>
-                                        </tr>
-                                        <tr>
-                                            <td> USR014 </td>
-                                            <td> 行为异常 </td>
-                                            <td> 2025-04-05 </td>
-                                            <td> <span class="badge bg-warning"> 审核中 </span> </td>
-                                            <td> <button class="btn btn-sm btn-outline-primary"> 审核 </button> </td>
-                                            <td> CNY </td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
 
-                            <!-- Pagination -->
-                            <div class="d-flex justify-content-between align-items-center mt-3">
-                                <div class="text-muted">
-                                    5 条记录每页
+                                <!-- Tab 2: 代理黑名单 -->
+                                <div class="tab-pane fade" id="agent-pane" role="tabpanel" aria-labelledby="agent-tab">
+                                    <!-- Filters -->
+                                    <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+                                        <div>
+                                            <button type="button" class="btn btn-primary px-3 shadow-sm" style="background-color: #3b82f6; border-color: #3b82f6; font-size: 0.9rem;">新增黑名单</button>
+                                        </div>
+                                        <div style="width: 200px;">
+                                            <input type="text" class="form-control" placeholder="代理账号" id="agent-filter-account" style="font-size: 0.9rem;">
+                                        </div>
+                                        <div style="width: 180px;">
+                                            <select class="form-select text-muted" id="agent-filter-type" style="font-size: 0.9rem;">
+                                                <option value="" selected>黑名单类型</option>
+                                                <option value="连续性活动">连续性活动</option>
+                                                <option value="每日登录">每日登录</option>
+                                                <option value="定期宝箱">定期宝箱</option>
+                                                <option value="下载有奖">下载有奖</option>
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <button type="button" class="btn btn-primary px-3 btn-search-agent shadow-sm" style="background-color: #3b82f6; border-color: #3b82f6; font-size: 0.9rem;">搜索</button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Table -->
+                                    <div class="table-responsive">
+                                        <table class="table table-bordered table-hover align-middle text-center" style="font-size: 0.9rem;">
+                                            <thead class="table-light">
+                                                <tr>
+                                                    <th class="py-3 text-muted fw-bold">创建时间</th>
+                                                    <th class="py-3 text-muted fw-bold">黑名单类型</th>
+                                                    <th class="py-3 text-muted fw-bold">代理Id</th>
+                                                    <th class="py-3 text-muted fw-bold">用户账号</th>
+                                                    <th class="py-3 text-muted fw-bold">操作</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody style="color: #475569;" id="agent-blacklist-tbody">
+                                                <tr>
+                                                    <td class="py-3">2026-06-11 05:35:10</td>
+                                                    <td>连续性活动</td>
+                                                    <td>10178310</td>
+                                                    <td>SLDLHK2026</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="py-3">2026-06-11 05:35:10</td>
+                                                    <td>每日登录</td>
+                                                    <td>10178310</td>
+                                                    <td>SLDLHK2026</td>
+                                                    <td><a href="#" class="text-decoration-none text-primary fw-bold delete-row">删除</a></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <!-- Pagination -->
+                                    <div class="d-flex justify-content-end align-items-center gap-3 mt-4 text-secondary" style="font-size: 0.9rem;">
+                                        <span class="agent-blacklist-total">共 2 条</span>
+                                        <nav aria-label="Page navigation">
+                                            <ul class="pagination pagination-sm mb-0 align-items-center" style="--bs-pagination-border-width: 0; --bs-pagination-bg: transparent; --bs-pagination-active-bg: transparent; --bs-pagination-active-color: #0d6efd; --bs-pagination-hover-bg: transparent;">
+                                                <li class="page-item me-2">
+                                                    <a class="page-link text-secondary p-0" href="#" aria-label="Previous">
+                                                        <i class="bi bi-chevron-left"></i>
+                                                    </a>
+                                                </li>
+                                                <li class="page-item active me-2">
+                                                    <a class="page-link fw-bold px-2 py-0" href="#">1</a>
+                                                </li>
+                                                <li class="page-item">
+                                                    <a class="page-link text-secondary p-0" href="#" aria-label="Next">
+                                                        <i class="bi bi-chevron-right"></i>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </nav>
+                                    </div>
                                 </div>
-                                <nav>
-                                    <ul class="pagination mb-0">
-                                        <li class="page-item disabled">
-                                            <a class="page-link" href="#" tabindex="-1"> 上一页 </a>
-                                        </li>
-                                        <li class="page-item 活跃">
-                                            <a class="page-link" href="#">1</a>
-                                        </li>
-                                        <li class="page-item">
-                                            <a class="page-link" href="#">2</a>
-                                        </li>
-                                        <li class="page-item">
-                                            <a class="page-link" href="#">3</a>
-                                        </li>
-                                        <li class="page-item">
-                                            <a class="page-link" href="#"> 下一页 </a>
-                                        </li>
-                                    </ul>
-                                </nav>
                             </div>
                         </div>
                     </div>
@@ -237,5 +401,122 @@
     <script src="https://cdn.jsdelivr.net/npm/moment@2.29.4/moment.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/daterangepicker@3.1.0/daterangepicker.min.js"></script>
     <script src="js/main.js"></script>
+    <script>
+        $(document).ready(function() {
+            // User blacklist search filter
+            $('.btn-search-user').on('click', function() {
+                var memberQuery = $('#user-filter-member').val().toLowerCase().trim();
+                var agentQuery = $('#user-filter-agent').val().toLowerCase().trim();
+                var typeQuery = $('#user-filter-type').val();
+                
+                var visibleCount = 0;
+                var hasData = false;
+                
+                $('#user-blacklist-tbody tr').each(function() {
+                    if ($(this).attr('id') === 'user-no-data-row') return;
+                    
+                    var $row = $(this);
+                    var rowType = $row.find('td:eq(1)').text().trim();
+                    var rowAgent = $row.find('td:eq(2)').text().trim().toLowerCase();
+                    var rowMemberId = $row.find('td:eq(3)').text().trim().toLowerCase();
+                    var rowMemberAcct = $row.find('td:eq(4)').text().trim().toLowerCase();
+                    
+                    var matchMember = (!memberQuery || rowMemberId.indexOf(memberQuery) !== -1 || rowMemberAcct.indexOf(memberQuery) !== -1);
+                    var matchAgent = (!agentQuery || rowAgent.indexOf(agentQuery) !== -1);
+                    var matchType = (!typeQuery || rowType === typeQuery);
+                    
+                    if (matchMember && matchAgent && matchType) {
+                        $row.show();
+                        visibleCount++;
+                        hasData = true;
+                    } else {
+                        $row.hide();
+                    }
+                });
+                
+                if (!hasData) {
+                    if ($('#user-no-data-row').length === 0) {
+                        $('#user-blacklist-tbody').append('<tr id="user-no-data-row"><td colspan="6" class="text-center py-4 text-muted">暂无数据</td></tr>');
+                    }
+                    $('#user-no-data-row').show();
+                } else {
+                    $('#user-no-data-row').hide();
+                }
+                
+                $('.user-blacklist-total').text('共 ' + (hasData ? visibleCount : '0') + ' 条');
+            });
+            
+            // Agent blacklist search filter
+            $('.btn-search-agent').on('click', function() {
+                var agentQuery = $('#agent-filter-account').val().toLowerCase().trim();
+                var typeQuery = $('#agent-filter-type').val();
+                
+                var visibleCount = 0;
+                var hasData = false;
+                
+                $('#agent-blacklist-tbody tr').each(function() {
+                    if ($(this).attr('id') === 'agent-no-data-row') return;
+                    
+                    var $row = $(this);
+                    var rowType = $row.find('td:eq(1)').text().trim();
+                    var rowAgentId = $row.find('td:eq(2)').text().trim().toLowerCase();
+                    var rowAgentAcct = $row.find('td:eq(3)').text().trim().toLowerCase();
+                    
+                    var matchAgent = (!agentQuery || rowAgentId.indexOf(agentQuery) !== -1 || rowAgentAcct.indexOf(agentQuery) !== -1);
+                    var matchType = (!typeQuery || rowType === typeQuery);
+                    
+                    if (matchAgent && matchType) {
+                        $row.show();
+                        visibleCount++;
+                        hasData = true;
+                    } else {
+                        $row.hide();
+                    }
+                });
+                
+                if (!hasData) {
+                    if ($('#agent-no-data-row').length === 0) {
+                        $('#agent-blacklist-tbody').append('<tr id="agent-no-data-row"><td colspan="5" class="text-center py-4 text-muted">暂无数据</td></tr>');
+                    }
+                    $('#agent-no-data-row').show();
+                } else {
+                    $('#agent-no-data-row').hide();
+                }
+                
+                $('.agent-blacklist-total').text('共 ' + (hasData ? visibleCount : '0') + ' 条');
+            });
+            
+            // Delete row handler
+            $(document).on('click', '.delete-row', function(e) {
+                e.preventDefault();
+                if (confirm('确认要删除该黑名单吗？')) {
+                    var $tbody = $(this).closest('tbody');
+                    $(this).closest('tr').remove();
+                    
+                    // Update count
+                    var isUser = $tbody.attr('id') === 'user-blacklist-tbody';
+                    var count = $tbody.find('tr:not(#user-no-data-row, #agent-no-data-row)').length;
+                    
+                    if (isUser) {
+                        $('.user-blacklist-total').text('共 ' + count + ' 条');
+                        if (count === 0) {
+                            if ($('#user-no-data-row').length === 0) {
+                                $tbody.append('<tr id="user-no-data-row"><td colspan="6" class="text-center py-4 text-muted">暂无数据</td></tr>');
+                            }
+                            $('#user-no-data-row').show();
+                        }
+                    } else {
+                        $('.agent-blacklist-total').text('共 ' + count + ' 条');
+                        if (count === 0) {
+                            if ($('#agent-no-data-row').length === 0) {
+                                $tbody.append('<tr id="agent-no-data-row"><td colspan="5" class="text-center py-4 text-muted">暂无数据</td></tr>');
+                            }
+                            $('#agent-no-data-row').show();
+                        }
+                    }
+                }
+            });
+        });
+    </script>
 </body>
 </html>
