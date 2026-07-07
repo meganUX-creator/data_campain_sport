@@ -40,6 +40,15 @@
             color: #94a3b8 !important;
             border: none !important;
         }
+        .badge-new-user {
+            background-color: #168659;
+            color: #ffffff;
+            padding: 3px 8px;
+            font-size: 0.8rem;
+            border-radius: 6px;
+            font-weight: 500;
+            display: inline-block;
+        }
     </style>
 </head>
 
@@ -410,7 +419,7 @@
                                         <tr>
                                             <td>2026-07-01</td>
                                             <td>quan2166</td>
-                                            <td>是</td>
+                                            <td><span class="badge-new-user">是</span></td>
                                             <td>0 / 1</td>
                                             <td>0 / 24,305,000</td>
                                             <td>0 / 0</td>
@@ -470,7 +479,7 @@
                                         <tr>
                                             <td>2026-06-30</td>
                                             <td>rpp003</td>
-                                            <td>是</td>
+                                            <td><span class="badge-new-user">是</span></td>
                                             <td>0 / 1</td>
                                             <td>0 / 1,000,000</td>
                                             <td>0 / 0</td>
@@ -641,16 +650,16 @@
             // 1. Prepare Mock Data (from 2026-06-07 to 2026-07-06)
             let dataList = [
                 // 2026-07-06
-                { date: '2026-07-06', member: 'louis1234', isNew: false, depTimes: 0, depAmt: 0, withTimes: 0, withAmt: 0, lotteryBet: 0, lotteryValid: 0, lotteryWinLoss: 0, thirdpartyBet: 0, thirdpartyWinLoss: 0 },
-                { date: '2026-07-06', member: 'SLV20260202B', isNew: false, depTimes: 2, depAmt: 7602.83, withTimes: 2, withAmt: 4705.56, lotteryBet: 0, lotteryValid: 0, lotteryWinLoss: 0, thirdpartyBet: 0, thirdpartyWinLoss: 0 },
-                { date: '2026-07-06', member: 'SLR20260202C', isNew: false, depTimes: 1, depAmt: 140.51, withTimes: 1, withAmt: 3128.69, lotteryBet: 0, lotteryValid: 0, lotteryWinLoss: 0, thirdpartyBet: 0, thirdpartyWinLoss: 0 },
-                { date: '2026-07-06', member: 'SLR20260202A', isNew: false, depTimes: 1, depAmt: 140.51, withTimes: 1, withAmt: 3181.59, lotteryBet: 0, lotteryValid: 0, lotteryWinLoss: 0, thirdpartyBet: 0, thirdpartyWinLoss: 0 },
-                { date: '2026-07-06', member: 'SLR20260202D', isNew: false, depTimes: 1, depAmt: 140.51, withTimes: 1, withAmt: 290.43, lotteryBet: 0, lotteryValid: 0, lotteryWinLoss: 0, thirdpartyBet: 0, thirdpartyWinLoss: 0 },
-                { date: '2026-07-06', member: 'tginny06', isNew: false, depTimes: 3, depAmt: 45.43, withTimes: 3, withAmt: 45.43, lotteryBet: 0, lotteryValid: 0, lotteryWinLoss: 0, thirdpartyBet: 0, thirdpartyWinLoss: 0 },
+                { date: '2026-07-06', member: 'louis1234', isNew: true, depTimes: 0, depAmt: 0, withTimes: 0, withAmt: 0, lotteryBet: 50000, lotteryValid: 50000, lotteryWinLoss: -15000, thirdpartyBet: 120000, thirdpartyWinLoss: 35000 },
+                { date: '2026-07-06', member: 'SLV20260202B', isNew: false, depTimes: 2, depAmt: 7602.83, withTimes: 2, withAmt: 4705.56, lotteryBet: 25000, lotteryValid: 25000, lotteryWinLoss: 8000, thirdpartyBet: 60000, thirdpartyWinLoss: -12500 },
+                { date: '2026-07-06', member: 'SLR20260202C', isNew: false, depTimes: 1, depAmt: 140.51, withTimes: 1, withAmt: 3128.69, lotteryBet: 10000, lotteryValid: 10000, lotteryWinLoss: -3000, thirdpartyBet: 30000, thirdpartyWinLoss: -8500 },
+                { date: '2026-07-06', member: 'SLR20260202A', isNew: false, depTimes: 1, depAmt: 140.51, withTimes: 1, withAmt: 3181.59, lotteryBet: 15000, lotteryValid: 15000, lotteryWinLoss: 4500, thirdpartyBet: 40000, thirdpartyWinLoss: 12000 },
+                { date: '2026-07-06', member: 'SLR20260202D', isNew: false, depTimes: 1, depAmt: 140.51, withTimes: 1, withAmt: 290.43, lotteryBet: 8000, lotteryValid: 8000, lotteryWinLoss: -2500, thirdpartyBet: 20000, thirdpartyWinLoss: -4000 },
+                { date: '2026-07-06', member: 'tginny06', isNew: false, depTimes: 3, depAmt: 45.43, withTimes: 3, withAmt: 45.43, lotteryBet: 5000, lotteryValid: 5000, lotteryWinLoss: 1500, thirdpartyBet: 15000, thirdpartyWinLoss: -3000 },
                 { date: '2026-07-06', member: 'louis123', isNew: false, depTimes: 0, depAmt: 0, withTimes: 0, withAmt: 0, lotteryBet: 0, lotteryValid: 0, lotteryWinLoss: 0, thirdpartyBet: 0, thirdpartyWinLoss: 0 },
-                { date: '2026-07-06', member: 'tginny14', isNew: false, depTimes: 4, depAmt: 251.62, withTimes: 3, withAmt: 181.29, lotteryBet: 0, lotteryValid: 0, lotteryWinLoss: 0, thirdpartyBet: 0, thirdpartyWinLoss: 0 },
-                { date: '2026-07-06', member: 'jouventestbr1', isNew: false, depTimes: 1, depAmt: 351.58, withTimes: 0, withAmt: 0, lotteryBet: 0, lotteryValid: 0, lotteryWinLoss: 0, thirdpartyBet: 0, thirdpartyWinLoss: 0 },
-                { date: '2026-07-06', member: 'SLR20260626A', isNew: false, depTimes: 6, depAmt: 3391.14, withTimes: 0, withAmt: 0, lotteryBet: 0, lotteryValid: 0, lotteryWinLoss: 0, thirdpartyBet: 0, thirdpartyWinLoss: 0 },
+                { date: '2026-07-06', member: 'tginny14', isNew: false, depTimes: 4, depAmt: 251.62, withTimes: 3, withAmt: 181.29, lotteryBet: 12000, lotteryValid: 12000, lotteryWinLoss: -4200, thirdpartyBet: 28000, thirdpartyWinLoss: 7500 },
+                { date: '2026-07-06', member: 'jouventestbr1', isNew: false, depTimes: 1, depAmt: 351.58, withTimes: 0, withAmt: 0, lotteryBet: 6000, lotteryValid: 6000, lotteryWinLoss: -1800, thirdpartyBet: 18000, thirdpartyWinLoss: -4500 },
+                { date: '2026-07-06', member: 'SLR20260626A', isNew: false, depTimes: 6, depAmt: 3391.14, withTimes: 0, withAmt: 0, lotteryBet: 35000, lotteryValid: 35000, lotteryWinLoss: 9500, thirdpartyBet: 80000, thirdpartyWinLoss: -18000 },
                 // 2026-07-01
                 { date: '2026-07-01', member: 'albertvn01', isNew: false, depTimes: 0, depManualTimes: 0, depAmt: 0, depManualAmt: 0, withTimes: 0, withManualTimes: 1, withAmt: 2000, withManualAmt: 450000, lotteryBet: 10000, lotteryValid: 10000, lotteryWinLoss: -2000, thirdpartyBet: 50000, thirdpartyWinLoss: -5000 },
                 { date: '2026-07-01', member: 'quan2166', isNew: true, depTimes: 0, depManualTimes: 1, depAmt: 0, depManualAmt: 24305000, withTimes: 0, withManualTimes: 0, withAmt: 0, withManualAmt: 0, lotteryBet: 30000, lotteryValid: 30000, lotteryWinLoss: -3000, thirdpartyBet: 100000, thirdpartyWinLoss: -8000 },
@@ -837,17 +846,17 @@
                         <tr>
                             <td>${item.date}</td>
                             <td>${item.member}</td>
-                            <td>${item.isNew ? '是' : '否'}</td>
+                            <td>${item.isNew ? '<span class="badge-new-user">是</span>' : '否'}</td>
                             <td>${depTimes}</td>
                             <td class="amount-cell text-end">${formatNum(depAmt)}</td>
                             <td>${withTimes}</td>
                             <td class="amount-cell text-end">${formatNum(withAmt)}</td>
                             <td>${lotteryTimes}</td>
                             <td class="amount-cell text-end">${formatNum(lotteryBet)}</td>
-                            <td class="amount-cell text-end"><span class="${lotteryWinLoss < 0 ? 'text-danger' : (lotteryWinLoss > 0 ? 'text-success' : '')}">${formatNum(lotteryWinLoss)}</span></td>
+                            <td class="amount-cell text-end">${lotteryWinLoss < 0 ? `<span class="text-danger">-${formatNum(Math.abs(lotteryWinLoss))}</span>` : formatNum(lotteryWinLoss)}</td>
                             <td>${thirdpartyTimes}</td>
                             <td class="amount-cell text-end">${formatNum(thirdpartyBet)}</td>
-                            <td class="amount-cell text-end"><span class="${thirdpartyWinLoss < 0 ? 'text-danger' : (thirdpartyWinLoss > 0 ? 'text-success' : '')}">${formatNum(thirdpartyWinLoss)}</span></td>
+                            <td class="amount-cell text-end">${thirdpartyWinLoss < 0 ? `<span class="text-danger">-${formatNum(Math.abs(thirdpartyWinLoss))}</span>` : formatNum(thirdpartyWinLoss)}</td>
                         </tr>
                     `;
                     $tbody.append(rowHtml);
